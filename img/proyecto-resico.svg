@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="Preview of the RESICO invoice and tax return generator">
+  <defs>
+    <radialGradient id="glowGold" cx="90%" cy="8%" r="62%">
+      <stop offset="0" stop-color="#B9BDF4" stop-opacity="0.17"/>
+      <stop offset="1" stop-color="#B9BDF4" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowMint" cx="8%" cy="95%" r="55%">
+      <stop offset="0" stop-color="#8F97EC" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#8F97EC" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#FFFFFF" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="675" fill="#0C0D1A"/>
+  <rect width="1200" height="675" fill="url(#grid)"/>
+  <rect width="1200" height="675" fill="url(#glowGold)"/>
+  <rect width="1200" height="675" fill="url(#glowMint)"/>
+  <circle cx="96" cy="600" r="160" fill="none" stroke="#8F97EC" stroke-opacity="0.09" stroke-width="1"/>
+  <circle cx="96" cy="600" r="220" fill="none" stroke="#8F97EC" stroke-opacity="0.045" stroke-width="1"/>
+
+  <g font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+    <text x="72" y="74" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" letter-spacing="2.5" fill="#B9BDF4">RESICO / TAX SUITE</text>
+    <text x="72" y="126" font-size="44" font-weight="700" fill="#F7F7FF">Invoice &amp; Tax Return Generator</text>
+    <text x="72" y="164" font-size="19" fill="#9EA2C7">RESICO regime · Individual taxpayer</text>
+
+    <!-- Invoice card -->
+    <rect x="72" y="214" width="520" height="386" rx="24" fill="#14162E" stroke="#2D3260" stroke-width="2"/>
+    <text x="104" y="266" font-size="22" font-weight="600" fill="#F7F7FF">Invoice</text>
+    <rect x="462" y="242" width="98" height="28" rx="14" fill="#222656"/>
+    <text x="511" y="261" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" letter-spacing="1.2" fill="#8F97EC">ISSUED</text>
+
+    <text x="104" y="306" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.4" fill="#B9BDF4">FOLIO</text>
+    <text x="104" y="334" font-size="21" font-weight="600" fill="#F7F7FF">A-00042</text>
+
+    <text x="300" y="306" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.4" fill="#9A9EC4">DATE</text>
+    <text x="300" y="334" font-size="21" font-weight="500" fill="#F7F7FF">Mar 18, 2026</text>
+
+    <text x="104" y="374" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.4" fill="#9A9EC4">CONCEPT</text>
+    <text x="104" y="402" font-size="20" font-weight="500" fill="#F7F7FF">Professional services</text>
+
+    <line x1="104" y1="430" x2="560" y2="430" stroke="#252A52" stroke-width="2"/>
+
+    <text x="104" y="464" font-size="16" fill="#C9CDEC">Subtotal</text>
+    <text x="560" y="464" text-anchor="end" font-size="16" fill="#F7F7FF">$10,000.00</text>
+
+    <text x="104" y="498" font-size="16" fill="#C9CDEC">ISR withheld</text>
+    <text x="560" y="498" text-anchor="end" font-size="16" fill="#C9CDEC">-$125.00</text>
+
+    <line x1="104" y1="518" x2="560" y2="518" stroke="#252A52" stroke-width="2" stroke-dasharray="4 6"/>
+
+    <text x="104" y="556" font-size="18" font-weight="600" fill="#F7F7FF">Total</text>
+    <text x="560" y="558" text-anchor="end" font-size="28" font-weight="700" fill="#B9BDF4">$9,875.00</text>
+
+    <!-- Monthly return card -->
+    <rect x="624" y="214" width="504" height="386" rx="24" fill="#14162E" stroke="#2D3260" stroke-width="2"/>
+    <text x="656" y="266" font-size="22" font-weight="600" fill="#F7F7FF">Monthly return</text>
+    <text x="1096" y="263" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="1.2" fill="#9A9EC4">MARCH 2026</text>
+
+    <rect x="656" y="292" width="440" height="80" rx="14" fill="#111329" stroke="#252A52" stroke-width="1.5"/>
+    <text x="678" y="323" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.4" fill="#9A9EC4">ACCUMULATED INCOME</text>
+    <text x="678" y="355" font-size="25" font-weight="600" fill="#F7F7FF">$45,000.00</text>
+
+    <rect x="656" y="386" width="440" height="80" rx="14" fill="#111329" stroke="#252A52" stroke-width="1.5"/>
+    <text x="678" y="417" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.4" fill="#9A9EC4">ESTIMATED ISR</text>
+    <text x="678" y="449" font-size="25" font-weight="700" fill="#8F97EC">$562.50</text>
+
+    <!-- mini bars -->
+    <g>
+      <rect x="962" y="436" width="18" height="24" rx="4" fill="#8F97EC" opacity="0.35"/>
+      <rect x="988" y="424" width="18" height="36" rx="4" fill="#8F97EC" opacity="0.5"/>
+      <rect x="1014" y="412" width="18" height="48" rx="4" fill="#8F97EC" opacity="0.7"/>
+      <rect x="1040" y="398" width="18" height="62" rx="4" fill="#8F97EC"/>
+    </g>
+
+    <rect x="656" y="496" width="204" height="48" rx="12" fill="#B9BDF4"/>
+    <text x="758" y="526" text-anchor="middle" font-size="15" font-weight="700" fill="#0C0D1A">Download PDF</text>
+    <text x="1096" y="525" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.4" fill="#8F97EC">PDF READY</text>
+
+    <text x="72" y="640" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="2" fill="#6F7398">AUREUM / CASE STUDY</text>
+  </g>
+</svg>

@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="Preview of the customer loyalty system with points and QR code">
+  <defs>
+    <radialGradient id="glowGold" cx="12%" cy="10%" r="65%">
+      <stop offset="0" stop-color="#B9BDF4" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#B9BDF4" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowMint" cx="92%" cy="95%" r="55%">
+      <stop offset="0" stop-color="#8F97EC" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#8F97EC" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="barGold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#DFE1FB"/>
+      <stop offset="1" stop-color="#B9BDF4"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#FFFFFF" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="675" fill="#0C0D1A"/>
+  <rect width="1200" height="675" fill="url(#grid)"/>
+  <rect width="1200" height="675" fill="url(#glowGold)"/>
+  <rect width="1200" height="675" fill="url(#glowMint)"/>
+  <circle cx="1110" cy="80" r="150" fill="none" stroke="#B9BDF4" stroke-opacity="0.1" stroke-width="1"/>
+  <circle cx="1110" cy="80" r="210" fill="none" stroke="#B9BDF4" stroke-opacity="0.05" stroke-width="1"/>
+
+  <g font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+    <text x="72" y="74" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" letter-spacing="2.5" fill="#B9BDF4">LOYALTY / QR</text>
+    <text x="72" y="126" font-size="44" font-weight="700" fill="#F7F7FF">Loyalty Program</text>
+    <text x="72" y="164" font-size="19" fill="#9EA2C7">Points, visits and rewards in a single scan</text>
+
+    <!-- Customer card -->
+    <rect x="72" y="214" width="600" height="384" rx="24" fill="#14162E" stroke="#2D3260" stroke-width="2"/>
+    <circle cx="128" cy="276" r="28" fill="#1A1D3D" stroke="#B9BDF4" stroke-width="2"/>
+    <text x="128" y="283" text-anchor="middle" font-size="18" font-weight="700" fill="#B9BDF4">MG</text>
+    <text x="172" y="272" font-size="24" font-weight="600" fill="#F7F7FF">María González</text>
+    <text x="172" y="299" font-size="15" fill="#9A9EC4">Gold tier · Member since 2024</text>
+    <line x1="104" y1="334" x2="640" y2="334" stroke="#252A52" stroke-width="2"/>
+
+    <text x="104" y="374" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="1.6" fill="#9A9EC4">POINTS BALANCE</text>
+    <text x="104" y="438" font-size="64" font-weight="700" fill="#B9BDF4">1,250</text>
+    <text x="300" y="436" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" fill="#8F97EC">pts</text>
+
+    <text x="460" y="374" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="1.4" fill="#9A9EC4">NEXT REWARD</text>
+    <rect x="460" y="392" width="180" height="10" rx="5" fill="#252A52"/>
+    <rect x="460" y="392" width="132" height="10" rx="5" fill="url(#barGold)"/>
+    <text x="460" y="430" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#C9CDEC">750 / 1,000 pts</text>
+
+    <rect x="104" y="478" width="164" height="86" rx="14" fill="#111329" stroke="#252A52" stroke-width="1.5"/>
+    <text x="122" y="507" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.2" fill="#9A9EC4">VISITS</text>
+    <text x="122" y="541" font-size="26" font-weight="700" fill="#F7F7FF">24</text>
+
+    <rect x="282" y="478" width="164" height="86" rx="14" fill="#111329" stroke="#252A52" stroke-width="1.5"/>
+    <text x="300" y="507" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.2" fill="#9A9EC4">REWARDS</text>
+    <text x="300" y="541" font-size="26" font-weight="700" fill="#8F97EC">06</text>
+
+    <rect x="460" y="478" width="180" height="86" rx="14" fill="#111329" stroke="#252A52" stroke-width="1.5"/>
+    <text x="478" y="507" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.2" fill="#9A9EC4">LAST VISIT</text>
+    <text x="478" y="541" font-size="24" font-weight="600" fill="#F7F7FF">Today</text>
+
+    <!-- QR card -->
+    <rect x="712" y="214" width="416" height="384" rx="24" fill="#14162E" stroke="#2D3260" stroke-width="2"/>
+    <text x="744" y="260" font-size="22" font-weight="600" fill="#F7F7FF">Scan to earn</text>
+    <rect x="805" y="282" width="230" height="224" rx="18" fill="#F7F7FF"/>
+    <g fill="#0C0D1A">
+      <!-- top-left finder -->
+      <rect x="827" y="304" width="52" height="52" rx="6"/>
+      <rect x="835" y="312" width="36" height="36" rx="3" fill="#F7F7FF"/>
+      <rect x="844" y="321" width="18" height="18" rx="2"/>
+      <!-- top-right finder -->
+      <rect x="961" y="304" width="52" height="52" rx="6"/>
+      <rect x="969" y="312" width="36" height="36" rx="3" fill="#F7F7FF"/>
+      <rect x="978" y="321" width="18" height="18" rx="2"/>
+      <!-- bottom-left finder -->
+      <rect x="827" y="438" width="52" height="52" rx="6"/>
+      <rect x="835" y="446" width="36" height="36" rx="3" fill="#F7F7FF"/>
+      <rect x="844" y="455" width="18" height="18" rx="2"/>
+      <!-- data modules -->
+      <rect x="895" y="306" width="10" height="10"/>
+      <rect x="911" y="314" width="10" height="10"/>
+      <rect x="927" y="306" width="10" height="10"/>
+      <rect x="943" y="322" width="10" height="10"/>
+      <rect x="911" y="332" width="10" height="10"/>
+      <rect x="895" y="340" width="10" height="10"/>
+      <rect x="931" y="344" width="10" height="10"/>
+      <rect x="951" y="348" width="10" height="10"/>
+      <rect x="827" y="368" width="10" height="10"/>
+      <rect x="843" y="376" width="10" height="10"/>
+      <rect x="859" y="368" width="26" height="10"/>
+      <rect x="895" y="376" width="10" height="10"/>
+      <rect x="911" y="368" width="10" height="10"/>
+      <rect x="927" y="380" width="10" height="10"/>
+      <rect x="943" y="372" width="10" height="10"/>
+      <rect x="959" y="380" width="10" height="10"/>
+      <rect x="975" y="368" width="10" height="10"/>
+      <rect x="991" y="376" width="10" height="10"/>
+      <rect x="1003" y="368" width="10" height="10"/>
+      <rect x="827" y="396" width="10" height="10"/>
+      <rect x="851" y="404" width="10" height="10"/>
+      <rect x="867" y="396" width="10" height="10"/>
+      <rect x="883" y="404" width="18" height="10"/>
+      <rect x="911" y="396" width="10" height="10"/>
+      <rect x="927" y="408" width="10" height="10"/>
+      <rect x="951" y="400" width="26" height="10"/>
+      <rect x="987" y="396" width="10" height="10"/>
+      <rect x="1003" y="408" width="10" height="10"/>
+      <rect x="895" y="426" width="10" height="10"/>
+      <rect x="919" y="434" width="10" height="10"/>
+      <rect x="935" y="426" width="10" height="10"/>
+      <rect x="951" y="434" width="10" height="10"/>
+      <rect x="975" y="426" width="10" height="10"/>
+      <rect x="991" y="442" width="10" height="10"/>
+      <rect x="967" y="452" width="10" height="10"/>
+      <rect x="895" y="452" width="10" height="10"/>
+      <rect x="911" y="460" width="10" height="10"/>
+      <rect x="927" y="452" width="26" height="10"/>
+      <rect x="959" y="468" width="10" height="10"/>
+      <rect x="983" y="464" width="10" height="10"/>
+      <rect x="1003" y="456" width="10" height="10"/>
+      <rect x="895" y="478" width="10" height="10"/>
+      <rect x="919" y="484" width="26" height="10"/>
+      <rect x="951" y="480" width="10" height="10"/>
+      <rect x="975" y="486" width="10" height="10"/>
+      <rect x="991" y="478" width="10" height="10"/>
+    </g>
+    <!-- scan corners -->
+    <g fill="none" stroke="#B9BDF4" stroke-width="3" stroke-linecap="round">
+      <path d="M805 300v-18h18"/>
+      <path d="M1035 300v-18h-18"/>
+      <path d="M805 488v18h18"/>
+      <path d="M1035 488v18h-18"/>
+    </g>
+    <text x="920" y="548" text-anchor="middle" font-size="15" fill="#C9CDEC">Point your camera at the QR code</text>
+    <rect x="806" y="560" width="228" height="26" rx="13" fill="#222656"/>
+    <text x="920" y="577" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.2" fill="#8F97EC">VISIT LOGGED · +120 PTS</text>
+
+    <text x="72" y="640" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="2" fill="#6F7398">AUREUM / CASE STUDY</text>
+  </g>
+</svg>

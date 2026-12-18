@@ -4,137 +4,207 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Luis Naal | Desarrollador Full Stack</title>
-    <meta name="description" content="Portafolio de Luis Naal Pacheco, Desarrollador Full Stack especializado en automatización de procesos contables y financieros." />
-    
-    <!-- Tailwind CSS vía CDN -->
-    <script src="https://cdn.tailwindcss.com"></script>
+    <meta name="description" content="Portafolio de Luis Naal Pacheco, Ingeniero de Software y Desarrollador Full Stack con experiencia en desarrollo web, móvil, APIs, microservicios y servicios en la nube." />
+    <meta name="theme-color" content="#111316" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Luis Naal | Ingeniero de Software Full Stack" />
+    <meta property="og:description" content="Portafolio de Luis Naal Pacheco, Ingeniero de Software y Desarrollador Full Stack con experiencia en desarrollo web, móvil, APIs, microservicios y servicios en la nube." />
+    <link rel="icon" type="image/svg+xml" href="img/favicon.svg" />
 
     <!-- Font Awesome para íconos -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
 
-    <!-- Google Fonts: Inter -->
+    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
 
     <!-- Estilos principales -->
     <link rel="stylesheet" href="styles/main.css" />
 </head>
 <body>
+    <a class="skip-link" href="#main" data-i18n="a11y.skip">Saltar al contenido</a>
 
     <!-- ============================================ -->
     <!-- NAVBAR -->
     <!-- ============================================ -->
-    <nav class="navbar" id="navbar" role="navigation" aria-label="Navegación principal">
-        <div class="logo">&lt;<span>AureumDev</span>/&gt;</div>
-        <ul class="nav-links">
-            <li><a href="#about">Sobre Mí</a></li>
-            <li><a href="#skills">Habilidades</a></li>
-            <li><a href="#projects">Proyectos</a></li>
-            <li><a href="#experience">Experiencia</a></li>
-            <li><a href="#contact">Contacto</a></li>
+    <nav class="navbar" id="navbar" role="navigation" aria-label="Navegación principal" data-i18n-aria-label="nav.aria">
+        <a class="logo" href="#home" aria-label="AureumDev, inicio" data-i18n-aria-label="nav.home">&lt;<span>AureumDev</span>/&gt;</a>
+
+        <ul class="nav-links" id="primaryNavigation">
+            <li><a href="#about" data-i18n="nav.about">Sobre mí</a></li>
+            <li><a href="#skills" data-i18n="nav.skills">Habilidades</a></li>
+            <li><a href="#projects" data-i18n="nav.projects">Proyectos</a></li>
+            <li><a href="#experience" data-i18n="nav.experience">Experiencia</a></li>
+            <li><a href="#contact" data-i18n="nav.contact">Contacto</a></li>
         </ul>
-        <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">
-            <i class="fas fa-bars"></i>
-        </button>
+
+        <div class="nav-right">
+            <div class="lang-switch" role="group" aria-label="Seleccionar idioma" data-i18n-aria-label="nav.langAria">
+                <button type="button" class="lang-btn" data-lang="es" aria-pressed="true" title="Español" data-i18n-title="nav.langEsTitle">ES</button>
+                <button type="button" class="lang-btn" data-lang="en" aria-pressed="false" title="English" data-i18n-title="nav.langEnTitle">EN</button>
+            </div>
+            <button class="menu-toggle" id="menuToggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="primaryNavigation">
+                <i class="fas fa-bars" aria-hidden="true"></i>
+            </button>
+        </div>
     </nav>
 
+    <main id="main">
     <!-- ============================================ -->
     <!-- HERO -->
     <!-- ============================================ -->
-    <section class="hero" id="home" aria-label="Presentación">
+    <section class="hero" id="home" aria-label="Presentación" data-i18n-aria-label="hero.aria">
+        <div class="hero-watermark" aria-hidden="true">AUREUM</div>
         <div class="hero-content">
             <div class="hero-text">
-                <div class="badge">
-                    <i class="fas fa-code" aria-hidden="true"></i> Full Stack Developer
+                <div class="hero-status">
+                    <span class="status-dot" aria-hidden="true"></span>
+                    <span data-i18n="hero.status">Disponible para nuevas oportunidades</span>
                 </div>
-                <h1>
-                    Hola, soy <br />
-                    <span class="highlight">Luis Naal Pacheco</span>
-                </h1>
-                <p>
-                    Desarrollador full-stack con experiencia en automatización y desarrollo de aplicaciones escalables. Construyo soluciones tecnológicas que optimizan procesos y mejoran la experiencia de usuario.
-                    <br>React · Node · AWS · Flutter
+                <p class="hero-kicker"><span class="prompt" aria-hidden="true">$</span> <span data-i18n="hero.kicker">// Luis Naal Pacheco</span></p>
+                <h1 data-i18n-html="hero.titleHtml">Ingeniero de Software <span class="grad">Full Stack</span>.</h1>
+                <p class="hero-lead" data-i18n="hero.lead">
+                    Desarrollo aplicaciones full stack de punta a punta: frontend, backend, APIs, bases de datos y servicios en la nube, con experiencia en desarrollo móvil y automatización de procesos.
                 </p>
+                <div class="hero-stack" aria-label="Stack principal" data-i18n-aria-label="hero.stackAria">
+                    <span>React</span>
+                    <span>Node.js</span>
+                    <span>AWS</span>
+                    <span>Flutter</span>
+                    <span>TypeScript</span>
+                </div>
                 <div class="hero-buttons">
-                    <a href="#projects" class="btn-primary">
-                        <i class="fas fa-rocket" aria-hidden="true"></i> Ver Proyectos
+                    <a href="#projects" class="btn btn-primary">
+                        <i class="fas fa-terminal" aria-hidden="true"></i> <span data-i18n="hero.ctaProjects">Ver proyectos</span>
                     </a>
-                    <a href="#contact" class="btn-secondary">
-                        <i class="fas fa-paper-plane" aria-hidden="true"></i> Contáctame
+                    <a href="#contact" class="btn btn-ghost">
+                        <i class="fas fa-paper-plane" aria-hidden="true"></i> <span data-i18n="hero.ctaContact">Contáctame</span>
+                    </a>
+                </div>
+                <div class="hero-links" aria-label="Enlaces profesionales" data-i18n-aria-label="hero.linksAria">
+                    <a href="https://github.com/Lucas-Naal" target="_blank" rel="noopener noreferrer" title="GitHub de Luis Naal" data-i18n-title="hero.githubTitle">
+                        <i class="fab fa-github" aria-hidden="true"></i> <span>GitHub</span>
+                    </a>
+                    <a href="https://www.linkedin.com/in/luisnaaldev/" target="_blank" rel="noopener noreferrer" title="LinkedIn de Luis Naal" data-i18n-title="hero.linkedinTitle">
+                        <i class="fab fa-linkedin-in" aria-hidden="true"></i> <span>LinkedIn</span>
+                    </a>
+                    <a href="cv.pdf" target="_blank" rel="noopener noreferrer" title="Ver CV" data-i18n-title="hero.cvTitle">
+                        <i class="fas fa-file-lines" aria-hidden="true"></i> <span>CV</span>
                     </a>
                 </div>
             </div>
-            <div class="hero-image">
-                <div class="profile-placeholder">
-                    <img 
-                        src="https://avatarfiles.alphacoders.com/353/thumb-350-353942.webp" 
-                        alt="Foto de perfil de Luis Naal Pacheco" 
-                        loading="lazy"
-                        width="360"
-                        height="360"
-                    />
+
+            <div class="hero-visual">
+                <div class="dev-card">
+                    <div class="window-bar">
+                        <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                        <span class="file">luis-naal.ts</span>
+                        <span class="lang-tag">TS</span>
+                    </div>
+                    <div class="dev-photo">
+                        <img
+                            src="img/profile.jpeg"
+                            alt="Foto de perfil de Luis Naal Pacheco"
+                            data-i18n-alt="hero.photoAlt"
+                            width="400"
+                            height="400"
+                        />
+                        <span class="dev-tag">
+                            <i class="fas fa-code" aria-hidden="true"></i>
+                            <span data-i18n="hero.badge">Desarrollador Full Stack</span>
+                        </span>
+                    </div>
+                    <div class="dev-code" aria-hidden="true">
+                        <div><span class="tok-keyword">const</span> <span class="tok-variable">luis</span> <span class="tok-operator">=</span> <span class="tok-brace">{</span></div>
+                        <div>&nbsp;&nbsp;<span class="tok-property">role</span><span class="tok-punctuation">:</span> <span class="tok-string">"<span data-i18n="hero.codeRole">Desarrollador Full Stack</span>"</span><span class="tok-punctuation">,</span></div>
+                        <div>&nbsp;&nbsp;<span class="tok-property">focus</span><span class="tok-punctuation">:</span> <span class="tok-string">"<span data-i18n="hero.codeFocus">automatización de procesos</span>"</span><span class="tok-punctuation">,</span></div>
+                        <div>&nbsp;&nbsp;<span class="tok-property">location</span><span class="tok-punctuation">:</span> <span class="tok-string">"<span data-i18n="hero.codeLocation">México</span>"</span><span class="tok-punctuation">,</span></div>
+                        <div>&nbsp;&nbsp;<span class="tok-property">interests</span><span class="tok-punctuation">:</span> <span class="tok-bracket">[</span></div>
+                        <div>&nbsp;&nbsp;&nbsp;&nbsp;<span class="tok-string">"<span data-i18n="hero.interestRpg">RPGs</span>"</span><span class="tok-punctuation">,</span> <span class="tok-string">"<span data-i18n="hero.interestGaming">Videojuegos</span>"</span><span class="tok-punctuation">,</span> <span class="tok-string">"<span data-i18n="hero.interestTcg">TCG</span>"</span><span class="tok-punctuation">,</span></div>
+                        <div>&nbsp;&nbsp;&nbsp;&nbsp;<span class="tok-string">"<span data-i18n="hero.interestMusic">Música</span>"</span><span class="tok-punctuation">,</span> <span class="tok-string">"<span data-i18n="hero.interestCoding">Programación</span>"</span><span class="tok-punctuation">,</span> <span class="tok-string">"<span data-i18n="hero.interestMovies">Películas</span>"</span></div>
+                        <div>&nbsp;&nbsp;<span class="tok-bracket">]</span></div>
+                        <div><span class="tok-brace">}</span><span class="tok-punctuation">;</span></div>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
+    <!-- TICKER -->
+    <div class="ticker" aria-hidden="true">
+        <div class="ticker-track">
+            <div class="ticker-group">
+                <span>React</span><i>✦</i><span>NestJS</span><i>✦</i><span>TypeScript</span><i>✦</i><span>Node.js</span><i>✦</i><span>AWS Lambda</span><i>✦</i><span>PostgreSQL</span><i>✦</i><span>Flutter</span><i>✦</i><span>RabbitMQ</span><i>✦</i><span>Tailwind CSS</span><i>✦</i><span>Jest</span><i>✦</i>
+            </div>
+            <div class="ticker-group">
+                <span>React</span><i>✦</i><span>NestJS</span><i>✦</i><span>TypeScript</span><i>✦</i><span>Node.js</span><i>✦</i><span>AWS Lambda</span><i>✦</i><span>PostgreSQL</span><i>✦</i><span>Flutter</span><i>✦</i><span>RabbitMQ</span><i>✦</i><span>Tailwind CSS</span><i>✦</i><span>Jest</span><i>✦</i>
+            </div>
+        </div>
+    </div>
+
     <!-- ============================================ -->
     <!-- SOBRE MÍ -->
     <!-- ============================================ -->
-    <section class="section" id="about" aria-label="Sobre mí">
-        <h2 class="section-title">
-            Sobre <span class="highlight">Mí</span>
-        </h2>
-        <div class="section-subtitle">
-            Ingeniero en Desarrollo y Gestión de Software · Apasionado por la automatización
+    <section class="section" id="about" aria-labelledby="about-title">
+        <div class="section-head" data-reveal>
+            <p class="eyebrow" data-i18n="about.eyebrow">01 — Sobre mí</p>
+            <h2 class="section-title" id="about-title" data-i18n-html="about.titleHtml">Sobre <span class="grad">mí</span></h2>
+            <p class="section-subtitle" data-i18n="about.subtitle">Ingeniero en Desarrollo y Gestión de Software · Desarrollo web, móvil y automatización</p>
         </div>
 
         <div class="about-grid">
-            <div class="about-text">
-                <p>
-                    Soy Ingeniero en Desarrollo y Gestión de Software egresado de la
-                    <strong>Universidad Tecnológica Metropolitana</strong>, con formación
-                    técnica en Informática desde 2018 que me ha dado una base sólida en sistemas.
-                </p>
-                <p>
-                    Mi experiencia combina el desarrollo <strong>full-stack</strong> con un
-                    enfoque especial en <strong>automatización de procesos contables y fiscales</strong>.
-                    He trabajado con tecnologías modernas como React, Node.js, AWS (Lambda, S3)
-                    y bases de datos SQL, desarrollando soluciones que han reducido tiempos
-                    de procesos hasta en un <strong>80%</strong>.
-                </p>
-                <p>
-                    Lo que me diferencia es mi capacidad para <strong>entender el negocio</strong>
-                    y traducirlo en código funcional. He modificado librerías open-source para
-                    adaptarlas a necesidades específicas, implementado microservicios con NestJS,
-                    y desarrollado aplicaciones multiplataforma con Flutter.
-                </p>
+            <div class="readme-card" data-reveal>
+                <div class="window-bar" aria-hidden="true">
+                    <span class="dots"><i></i><i></i><i></i></span>
+                    <span class="file">README.md</span>
+                </div>
+                <div class="readme-body">
+                    <p data-i18n-html="about.p1Html">
+                        Soy Ingeniero en Desarrollo y Gestión de Software egresado de la
+                        <strong>Universidad Tecnológica Metropolitana</strong>, con formación
+                        técnica en Informática desde 2018 que me ha dado una base sólida en sistemas.
+                    </p>
+                    <p data-i18n-html="about.p2Html">
+                        Mi experiencia combina el desarrollo <strong>full-stack</strong> con la
+                        <strong>automatización de procesos</strong>, incluyendo proyectos contables y fiscales.
+                        He trabajado con tecnologías modernas como React, Node.js, AWS (Lambda, S3)
+                        y bases de datos SQL, desarrollando soluciones que han reducido tiempos
+                        de procesos hasta en un <strong>80%</strong>.
+                    </p>
+                    <p data-i18n-html="about.p3Html">
+                        Lo que me diferencia es mi capacidad para <strong>entender el negocio</strong>
+                        y traducirlo en código funcional. He modificado librerías open-source para
+                        adaptarlas a necesidades específicas, implementado microservicios con NestJS,
+                        y desarrollado aplicaciones multiplataforma con Flutter.
+                    </p>
+                </div>
             </div>
-            <div class="about-stats">
+
+            <div class="about-stats" data-reveal>
                 <div class="stat-card">
                     <div class="stat-number">2</div>
-                    <div class="stat-label">Años de experiencia</div>
+                    <div class="stat-label" data-i18n="about.statYears">Años de experiencia</div>
                 </div>
                 <div class="stat-card">
-                    <div class="stat-number">5</div>
-                    <div class="stat-label">Tecnologías principales</div>
+                    <div class="stat-number">17</div>
+                    <div class="stat-label" data-i18n="about.statTech">Tecnologías en mi stack</div>
                 </div>
                 <div class="stat-card">
-                    <div class="stat-number">3</div>
-                    <div class="stat-label">Empresas colaboradas</div>
+                    <div class="stat-number">4</div>
+                    <div class="stat-label" data-i18n="about.statCompanies">Empresas colaboradas</div>
                 </div>
                 <div class="stat-card">
                     <div class="stat-number">80%</div>
-                    <div class="stat-label">Reducción de tiempos</div>
+                    <div class="stat-label" data-i18n="about.statTime">Reducción de tiempos</div>
                 </div>
                 <div class="stat-card">
                     <div class="stat-number">100%</div>
-                    <div class="stat-label">Precisión en cálculos</div>
+                    <div class="stat-label" data-i18n="about.statAccuracy">Precisión en cálculos</div>
                 </div>
                 <div class="stat-card">
                     <div class="stat-number">B1</div>
-                    <div class="stat-label">Inglés intermedio</div>
+                    <div class="stat-label" data-i18n="about.statEnglish">Inglés intermedio</div>
                 </div>
             </div>
         </div>
@@ -143,97 +213,117 @@
     <!-- ============================================ -->
     <!-- HABILIDADES -->
     <!-- ============================================ -->
-    <section class="section" id="skills" aria-label="Habilidades técnicas">
-        <h2 class="section-title">
-            Mis <span class="highlight">Habilidades</span>
-        </h2>
-        <div class="section-subtitle">
-            Tecnologías que uso para construir soluciones
+    <section class="section section--band" id="skills" aria-labelledby="skills-title">
+        <div class="section-head" data-reveal>
+            <p class="eyebrow" data-i18n="skills.eyebrow">02 — Stack</p>
+            <h2 class="section-title" id="skills-title" data-i18n-html="skills.titleHtml">Mis <span class="grad">habilidades</span></h2>
+            <p class="section-subtitle" data-i18n="skills.subtitle">Tecnologías que uso para construir soluciones</p>
         </div>
 
         <div class="skills-grid">
-            <div class="skill-item">
-                <i class="fab fa-react" aria-hidden="true"></i>
-                <span>React</span>
-            </div>
-            <div class="skill-item">
-                <i class="fab fa-node-js" aria-hidden="true"></i>
-                <span>Node.js</span>
-            </div>
-            <div class="skill-item">
-                <i class="fab fa-aws" aria-hidden="true"></i>
-                <span>AWS</span>
-            </div>
-            <div class="skill-item">
-                <i class="fas fa-database" aria-hidden="true"></i>
-                <span>PostgreSQL</span>
-            </div>
-            <div class="skill-item">
-                <i class="fab fa-js" aria-hidden="true"></i>
-                <span>JavaScript</span>
-            </div>
-            <div class="skill-item">
-                <i class="fab fa-java" aria-hidden="true"></i>
-                <span>Java</span>
-            </div>
-            <div class="skill-item">
-                <i class="fas fa-code" aria-hidden="true"></i>
-                <span>C#</span>
-            </div>
-            <div class="skill-item">
-                <i class="fas fa-server" aria-hidden="true"></i>
-                <span>NestJS</span>
-            </div>
-            <div class="skill-item">
-                <i class="fas fa-flask" aria-hidden="true"></i>
-                <span>Jest</span>
-            </div>
-            <div class="skill-item">
-                <i class="fas fa-cloud" aria-hidden="true"></i>
-                <span>Lambda</span>
-            </div>
-            <div class="skill-item">
-                <i class="fas fa-code-branch" aria-hidden="true"></i>
-                <span>Git</span>
-            </div>
-            <div class="skill-item">
-                <i class="fas fa-database" aria-hidden="true"></i>
-                <span>SQL Server</span>
-            </div>
-            <div class="skill-item">
-                <i class="fab fa-css3-alt" aria-hidden="true"></i>
-                <span>Tailwind</span>
-            </div>
-            <div class="skill-item">
-                <i class="fab fa-js" aria-hidden="true"></i>
-                <span>TypeScript</span>
-            </div>
+            <article class="skill-group" data-reveal>
+                <div class="skill-icon"><i class="fas fa-layer-group" aria-hidden="true"></i></div>
+                <h3 data-i18n="skills.frontendTitle">Frontend</h3>
+                <p data-i18n="skills.frontendDesc">Interfaces rápidas, accesibles y responsivas.</p>
+                <div class="skill-chips">
+                    <span>React</span>
+                    <span>TypeScript</span>
+                    <span>JavaScript</span>
+                    <span>Tailwind CSS</span>
+                    <span>Flutter</span>
+                </div>
+            </article>
+
+            <article class="skill-group" data-reveal>
+                <div class="skill-icon"><i class="fas fa-server" aria-hidden="true"></i></div>
+                <h3 data-i18n="skills.backendTitle">Backend</h3>
+                <p data-i18n="skills.backendDesc">APIs robustas y microservicios escalables.</p>
+                <div class="skill-chips">
+                    <span>Node.js</span>
+                    <span>NestJS</span>
+                    <span>C#</span>
+                    <span>Java</span>
+                    <span>RabbitMQ</span>
+                </div>
+            </article>
+
+            <article class="skill-group" data-reveal>
+                <div class="skill-icon"><i class="fas fa-cloud" aria-hidden="true"></i></div>
+                <h3 data-i18n="skills.cloudTitle">Cloud &amp; DevOps</h3>
+                <p data-i18n="skills.cloudDesc">Servicios en la nube y entornos Linux.</p>
+                <div class="skill-chips">
+                    <span>AWS Lambda</span>
+                    <span>AWS S3</span>
+                    <span>Git</span>
+                    <span>Linux</span>
+                </div>
+            </article>
+
+            <article class="skill-group" data-reveal>
+                <div class="skill-icon"><i class="fas fa-database" aria-hidden="true"></i></div>
+                <h3 data-i18n="skills.dataTitle">Data &amp; Testing</h3>
+                <p data-i18n="skills.dataDesc">Bases de datos relacionales y pruebas automatizadas.</p>
+                <div class="skill-chips">
+                    <span>PostgreSQL</span>
+                    <span>SQL Server</span>
+                    <span>Jest</span>
+                </div>
+            </article>
         </div>
     </section>
 
     <!-- ============================================ -->
     <!-- PROYECTOS -->
     <!-- ============================================ -->
-    <section class="section" id="projects" aria-label="Proyectos">
-        <h2 class="section-title">
-            Mis <span class="highlight">Proyectos</span>
-        </h2>
-        <div class="section-subtitle">
-            Soluciones que he desarrollado en mi experiencia profesional
+    <section class="section" id="projects" aria-labelledby="projects-title">
+        <div class="section-head" data-reveal>
+            <p class="eyebrow" data-i18n="projects.eyebrow">03 — Proyectos</p>
+            <h2 class="section-title" id="projects-title" data-i18n-html="projects.titleHtml">Mis <span class="grad">proyectos</span></h2>
+            <p class="section-subtitle" data-i18n="projects.subtitle">Soluciones que he desarrollado en mi experiencia profesional</p>
         </div>
 
         <div class="projects-grid">
-            <article class="project-card">
-                <div class="project-tag">
-                    <i class="fas fa-building" aria-hidden="true"></i> Experiencia Laboral
+            <article class="project-card project-card--featured" data-reveal>
+                <div class="teletouch-visual" aria-hidden="true">
+                    <span class="visual-orbit orbit-one"></span>
+                    <span class="visual-orbit orbit-two"></span>
+                    <span class="visual-core">T</span>
+                    <span class="visual-caption">TELETOUCH / 2026</span>
                 </div>
-                <h3>Sistema de Automatización Contable</h3>
-                <p>
+                <div class="project-body">
+                    <div class="project-top">
+                        <span class="project-tag"><i class="fas fa-bolt" aria-hidden="true"></i> <span data-i18n="projects.tagCurrent">Rol actual</span></span>
+                        <span class="project-badge"><span class="status-dot" aria-hidden="true"></span> <span data-i18n="projects.inProduction">En producción</span></span>
+                    </div>
+                    <h3>Teletouch · Full Stack Developer</h3>
+                    <p data-i18n="projects.p1Desc">Desarrollo y mantenimiento de aplicaciones web con TypeScript, React y NestJS. Integración de APIs, persistencia en PostgreSQL y comunicación asíncrona con RabbitMQ en entornos Linux. Colaboración en un sistema confidencial en producción.</p>
+                    <div class="project-tech">
+                        <span>TypeScript</span>
+                        <span>React</span>
+                        <span>NestJS</span>
+                        <span>PostgreSQL</span>
+                        <span>RabbitMQ</span>
+                        <span>Linux</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="project-card" data-reveal>
+                <div class="project-top">
+                    <span class="project-index">01</span>
+                    <span class="project-tag"><i class="fas fa-building" aria-hidden="true"></i> <span data-i18n="projects.tagWork">Experiencia laboral</span></span>
+                </div>
+                <h3 data-i18n="projects.p2Title">Sistema de Automatización Contable</h3>
+                <p data-i18n="projects.p2Desc">
                     Sistema integral para la gestión fiscal y contable de empresas mexicanas.
                     Automatiza el cálculo de impuestos (IVA, ISR), genera facturas CFDI y
                     realiza conciliaciones bancarias automáticas. Reducción del cierre mensual
                     de 5 días a 6 horas.
                 </p>
+                <div class="project-metric">
+                    <span class="metric-value" data-i18n="projects.p2MetricValue">5 días → 6 horas</span>
+                    <span class="metric-label" data-i18n="projects.p2MetricLabel">Cierre mensual</span>
+                </div>
                 <div class="project-tech">
                     <span>React</span>
                     <span>Tailwind</span>
@@ -242,19 +332,23 @@
                     <span>PostgreSQL</span>
                     <span>Jest</span>
                 </div>
-                
             </article>
 
-            <article class="project-card">
-                <div class="project-tag">
-                    <i class="fas fa-building" aria-hidden="true"></i> Experiencia Laboral
+            <article class="project-card" data-reveal>
+                <div class="project-top">
+                    <span class="project-index">02</span>
+                    <span class="project-tag"><i class="fas fa-building" aria-hidden="true"></i> <span data-i18n="projects.tagWork">Experiencia laboral</span></span>
                 </div>
-                <h3>Plataforma Multiplataforma de Gestión</h3>
-                <p>
+                <h3 data-i18n="projects.p3Title">Plataforma Multiplataforma de Gestión</h3>
+                <p data-i18n="projects.p3Desc">
                     Aplicación de gestión empresarial disponible en web (React) y dispositivos
                     móviles (Flutter). Arquitectura basada en microservicios con NestJS.
                     Implementación de 3 microservicios independientes para escalabilidad.
                 </p>
+                <div class="project-metric">
+                    <span class="metric-value" data-i18n="projects.p3MetricValue">3 microservicios</span>
+                    <span class="metric-label" data-i18n="projects.p3MetricLabel">Arquitectura</span>
+                </div>
                 <div class="project-tech">
                     <span>React</span>
                     <span>Flutter</span>
@@ -262,7 +356,50 @@
                     <span>SQL Server</span>
                     <span>Jest</span>
                 </div>
-                
+            </article>
+
+            <article class="project-card project-card--image" data-reveal>
+                <figure class="project-art">
+                    <div class="browser-bar" aria-hidden="true">
+                        <span class="dots"><i></i><i></i><i></i></span>
+                        <span class="file">loyalty.app</span>
+                    </div>
+                    <img src="img/proyecto-fidelizacion-qr.svg" alt="Vista previa del sistema de fidelización con puntos y QR" data-i18n-alt="projects.p4Alt" loading="lazy" decoding="async" width="1200" height="675" />
+                </figure>
+                <div class="project-top">
+                    <span class="project-index">03</span>
+                    <span class="project-tag"><i class="fas fa-star" aria-hidden="true"></i> <span data-i18n="projects.tagFeatured">Proyecto destacado</span></span>
+                </div>
+                <h3 data-i18n="projects.p4Title">Sistema de Fidelización de Clientes</h3>
+                <p data-i18n="projects.p4Desc">Sistema de fidelización que permite acumular puntos por cliente y registrar visitas o canjear recompensas mediante un código QR, simplificando la gestión del programa.</p>
+                <div class="project-tech">
+                    <span>Full Stack</span>
+                    <span>QR</span>
+                    <span data-i18n="projects.p4Tech3">Fidelización</span>
+                    <span data-i18n="projects.p4Tech4">Gestión de clientes</span>
+                </div>
+            </article>
+
+            <article class="project-card project-card--image" data-reveal>
+                <figure class="project-art">
+                    <div class="browser-bar" aria-hidden="true">
+                        <span class="dots"><i></i><i></i><i></i></span>
+                        <span class="file">resico.app</span>
+                    </div>
+                    <img src="img/proyecto-resico.svg" alt="Vista previa del generador de facturas y declaraciones RESICO" data-i18n-alt="projects.p5Alt" loading="lazy" decoding="async" width="1200" height="675" />
+                </figure>
+                <div class="project-top">
+                    <span class="project-index">04</span>
+                    <span class="project-tag"><i class="fas fa-star" aria-hidden="true"></i> <span data-i18n="projects.tagFeatured">Proyecto destacado</span></span>
+                </div>
+                <h3 data-i18n="projects.p5Title">Generador de Facturas y Declaraciones RESICO</h3>
+                <p data-i18n="projects.p5Desc">Desarrollé un sitio para generar facturas y declaraciones mensuales como persona física bajo el régimen RESICO, simplificando el cálculo de impuestos y la organización de la información fiscal.</p>
+                <div class="project-tech">
+                    <span data-i18n="projects.p5Tech1">Facturación</span>
+                    <span>RESICO</span>
+                    <span data-i18n="projects.p5Tech3">Declaraciones</span>
+                    <span data-i18n="projects.p5Tech4">Cálculo de ISR</span>
+                </div>
             </article>
         </div>
     </section>
@@ -270,72 +407,98 @@
     <!-- ============================================ -->
     <!-- EXPERIENCIA -->
     <!-- ============================================ -->
-    <section class="section" id="experience" aria-label="Experiencia profesional">
-        <h2 class="section-title">
-            Mi <span class="highlight">Trayectoria</span>
-        </h2>
-        <div class="section-subtitle">
-            Experiencia profesional acumulada
+    <section class="section section--band" id="experience" aria-labelledby="experience-title">
+        <div class="section-head" data-reveal>
+            <p class="eyebrow" data-i18n="experience.eyebrow">04 — Trayectoria</p>
+            <h2 class="section-title" id="experience-title" data-i18n-html="experience.titleHtml">Mi <span class="grad">trayectoria</span></h2>
+            <p class="section-subtitle" data-i18n="experience.subtitle">Experiencia profesional y formación académica</p>
         </div>
 
-        <div class="experience-timeline">
-            <article class="exp-item">
-                <div class="exp-date">2025 - 2026 · 1 año</div>
-                <div>
-                    <div class="exp-company">Empresa de Giro Contable</div>
-                    <div class="exp-role">Full Stack Developer</div>
-                    <div class="exp-desc">
+        <div class="timeline">
+            <article class="timeline-item timeline-item--current">
+                <div class="exp-card" data-reveal>
+                    <div class="exp-meta">
+                        <span class="exp-date" data-i18n="exp1.date">Nov 2026 – Actualidad · Presencial</span>
+                        <span class="exp-chip exp-chip--current"><span class="status-dot" aria-hidden="true"></span> <span data-i18n="exp.current">Actual</span></span>
+                    </div>
+                    <h3 class="exp-company">TELETOUCH</h3>
+                    <p class="exp-role">Full Stack Developer</p>
+                    <p class="exp-desc" data-i18n="exp1.desc">Desarrollo y mantenimiento de aplicaciones web con TypeScript, React y NestJS. Integración de APIs, persistencia en PostgreSQL y comunicación asíncrona con RabbitMQ en entornos Linux. Colaboración en un sistema confidencial en producción.</p>
+                </div>
+            </article>
+
+            <article class="timeline-item">
+                <div class="exp-card" data-reveal>
+                    <div class="exp-meta">
+                        <span class="exp-date" data-i18n="exp2.date">2025 – 2026 · 1 año</span>
+                        <span class="exp-chip" data-i18n="exp.work">Trabajo</span>
+                    </div>
+                    <h3 class="exp-company">TABLIA</h3>
+                    <p class="exp-role">Full Stack Developer</p>
+                    <p class="exp-desc" data-i18n="exp2.desc">
                         Desarrollo Front End con React, Tailwind y Hero UI. Backend con Node.js.
                         Modificación de librerías, AWS (Lambda, S3), pruebas directas a Lambda.
                         Reportes de IVA, ISR, módulos de timbrados, facturación y automatización
                         de procesos contables.
-                    </div>
+                    </p>
                 </div>
             </article>
 
-            <article class="exp-item">
-                <div class="exp-date">2025 · 5 meses</div>
-                <div>
-                    <div class="exp-company">HOSTECH</div>
-                    <div class="exp-role">Desarrollador Full Stack</div>
-                    <div class="exp-desc">
+            <article class="timeline-item">
+                <div class="exp-card" data-reveal>
+                    <div class="exp-meta">
+                        <span class="exp-date" data-i18n="exp3.date">2025 · 5 meses</span>
+                        <span class="exp-chip" data-i18n="exp.work">Trabajo</span>
+                    </div>
+                    <h3 class="exp-company">HOSTECH</h3>
+                    <p class="exp-role" data-i18n="exp3.role">Desarrollador Full Stack</p>
+                    <p class="exp-desc" data-i18n="exp3.desc">
                         Servicios profesionales. Backend con NestJS y desarrollo de microservicios.
                         Frontend con React. Pruebas unitarias con Jest.
-                    </div>
+                    </p>
                 </div>
             </article>
 
-            <article class="exp-item">
-                <div class="exp-date">2023 · 6 meses</div>
-                <div>
-                    <div class="exp-company">ETECNO</div>
-                    <div class="exp-role">Desarrollador Frontend Multiplataforma</div>
-                    <div class="exp-desc">
+            <article class="timeline-item">
+                <div class="exp-card" data-reveal>
+                    <div class="exp-meta">
+                        <span class="exp-date" data-i18n="exp4.date">2023 · 6 meses</span>
+                        <span class="exp-chip" data-i18n="exp.work">Trabajo</span>
+                    </div>
+                    <h3 class="exp-company">ETECNO</h3>
+                    <p class="exp-role" data-i18n="exp4.role">Desarrollador Frontend Multiplataforma</p>
+                    <p class="exp-desc" data-i18n="exp4.desc">
                         Desarrollo frontend multiplataforma con Dart y Flutter.
-                    </div>
+                    </p>
                 </div>
             </article>
 
-            <article class="exp-item" style="border-left-color: #555;">
-                <div class="exp-date">2021 - 2025</div>
-                <div>
-                    <div class="exp-company">Universidad Tecnológica Metropolitana</div>
-                    <div class="exp-role">Ingeniería en Desarrollo y Gestión de Software</div>
-                    <div class="exp-desc">
+            <article class="timeline-item timeline-item--edu">
+                <div class="exp-card" data-reveal>
+                    <div class="exp-meta">
+                        <span class="exp-date">2021 – 2025</span>
+                        <span class="exp-chip" data-i18n="exp.education">Formación</span>
+                    </div>
+                    <h3 class="exp-company">Universidad Tecnológica Metropolitana</h3>
+                    <p class="exp-role" data-i18n="exp5.role">Ingeniería en Desarrollo y Gestión de Software</p>
+                    <p class="exp-desc" data-i18n="exp5.desc">
                         Formación universitaria con enfoque en desarrollo de software, gestión de
                         proyectos y metodologías ágiles.
-                    </div>
+                    </p>
                 </div>
             </article>
 
-            <article class="exp-item" style="border-left-color: #555;">
-                <div class="exp-date">2018 - 2021</div>
-                <div>
-                    <div class="exp-company">Carrera Técnica en Informática</div>
-                    <div class="exp-role">Técnico en Informática</div>
-                    <div class="exp-desc">
-                        Formación técnica en sistemas, programación y soporte informático.
+            <article class="timeline-item timeline-item--edu">
+                <div class="exp-card" data-reveal>
+                    <div class="exp-meta">
+                        <span class="exp-date">2018 – 2021</span>
+                        <span class="exp-chip" data-i18n="exp.education">Formación</span>
                     </div>
+                    <h3 class="exp-company" data-i18n="exp6.company">Carrera Técnica en Informática</h3>
+                    <p class="exp-role" data-i18n="exp6.role">Técnico en Informática</p>
+                    <p class="exp-desc" data-i18n="exp6.desc">
+                        Formación técnica en sistemas, programación y soporte informático.
+                    </p>
                 </div>
             </article>
         </div>
@@ -344,106 +507,108 @@
     <!-- ============================================ -->
     <!-- CONTACTO -->
     <!-- ============================================ -->
-    <section class="section" id="contact" aria-label="Contacto">
-        <h2 class="section-title">
-            <span class="highlight">Contacto</span>
-        </h2>
-        <div class="section-subtitle">
-            ¿Tienes un proyecto? Hablemos
-        </div>
-
-        <div class="contact-container">
+    <section class="section" id="contact" aria-labelledby="contact-title">
+        <div class="contact-panel" data-reveal>
             <div class="contact-info">
-                <p>
+                <p class="eyebrow" data-i18n="contact.eyebrow">05 — Contacto</p>
+                <h2 class="section-title" id="contact-title" data-i18n-html="contact.titleHtml">Hablemos<span class="grad">.</span></h2>
+                <p class="section-subtitle" data-i18n="contact.subtitle">¿Tienes un proyecto o una vacante? Estoy abierto a nuevas oportunidades y colaboraciones.</p>
+                <p class="contact-lead" data-i18n="contact.lead">
                     Estoy abierto a nuevas oportunidades y colaboraciones.
                     Si tienes un proyecto en mente o quieres platicar sobre
                     automatización de procesos, ¡no dudes en contactarme!
                 </p>
+
+                <div class="mail-row">
+                    <a class="contact-mail" href="mailto:luis.naal.dev@proton.me">luis.naal.dev@proton.me</a>
+                    <button type="button" class="copy-btn" id="copyEmail" aria-label="Copiar correo electrónico" data-i18n-aria-label="contact.emailAria" title="Copiar correo" data-i18n-title="contact.emailTitle">
+                        <i class="fa-regular fa-copy" aria-hidden="true"></i>
+                    </button>
+                </div>
+
                 <div class="contact-links">
-                    <a href="https://www.linkedin.com/in/luisnaaldev/" 
-                       target="_blank" 
-                       rel="noopener noreferrer" 
+                    <a href="https://www.linkedin.com/in/luisnaaldev/"
+                       target="_blank"
+                       rel="noopener noreferrer"
                        title="LinkedIn de Luis Naal"
+                       data-i18n-title="contact.linkedinTitle"
                        aria-label="LinkedIn">
                         <i class="fab fa-linkedin-in" aria-hidden="true"></i>
                     </a>
-                    <a href="https://github.com/Lucas-Naal" 
-                       target="_blank" 
-                       rel="noopener noreferrer" 
+                    <a href="https://github.com/Lucas-Naal"
+                       target="_blank"
+                       rel="noopener noreferrer"
                        title="GitHub de Luis Naal"
+                       data-i18n-title="contact.githubTitle"
                        aria-label="GitHub">
                         <i class="fab fa-github" aria-hidden="true"></i>
                     </a>
-                    <a href="mailto:luisfernandonaalpacheco@gmail.com" 
+                    <a href="mailto:luis.naal.dev@proton.me"
                        title="Correo electrónico"
-                       aria-label="Enviar correo electrónico">
+                       data-i18n-title="contact.mailTitle"
+                       aria-label="Enviar correo electrónico"
+                       data-i18n-aria-label="contact.mailAria">
                         <i class="fas fa-envelope" aria-hidden="true"></i>
                     </a>
                 </div>
             </div>
-            
-            <form 
-                class="contact-form" 
-                id="contactForm" 
-                action="https://formspree.io/f/mwvdppyq" 
-                method="POST"
-            >
-                <input type="hidden" name="_next" value="https://tu-portafolio.com/gracias.html" />
-                <input type="text" name="_gotcha" style="display:none" />
-                
-                <label for="contactName" class="sr-only">Tu nombre</label>
-                <input 
-                    type="text" 
-                    id="contactName"
-                    name="name"
-                    placeholder="Tu nombre" 
-                    required 
-                    aria-required="true"
-                />
-                
-                <label for="contactEmail" class="sr-only">Tu correo electrónico</label>
-                <input 
-                    type="email" 
-                    id="contactEmail"
-                    name="email"
-                    placeholder="Tu correo electrónico" 
-                    required 
-                    aria-required="true"
-                />
-                
-                <label for="contactSubject" class="sr-only">Asunto</label>
-                <input 
-                    type="text" 
-                    id="contactSubject"
-                    name="subject"
-                    placeholder="Asunto" 
-                />
-                
-                <label for="contactMessage" class="sr-only">Mensaje</label>
-                <textarea 
-                    id="contactMessage"
-                    name="message"
-                    placeholder="Cuéntame sobre tu proyecto..."
-                    required
-                    aria-required="true"
-                ></textarea>
-                
-                <button type="submit">
-                    <i class="fas fa-paper-plane" aria-hidden="true"></i> Enviar mensaje
-                </button>
-            </form>
+
+            <div class="form-window">
+                <div class="window-bar" aria-hidden="true">
+                    <span class="dots"><i></i><i></i><i></i></span>
+                    <span class="file">new-message.ts</span>
+                </div>
+                <form class="contact-form" id="contactForm" action="https://formspree.io/f/xnpvbggg" method="POST">
+                    <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true" />
+
+                    <div class="form-row">
+                        <div class="field">
+                            <label for="contactName" data-i18n="form.nameLabel">Tu nombre</label>
+                            <input type="text" id="contactName" name="name" placeholder="Tu nombre" data-i18n-placeholder="form.namePlaceholder" required autocomplete="name" />
+                        </div>
+                        <div class="field">
+                            <label for="contactEmail" data-i18n="form.emailLabel">Tu correo electrónico</label>
+                            <input type="email" id="contactEmail" name="email" placeholder="Tu correo electrónico" data-i18n-placeholder="form.emailPlaceholder" required autocomplete="email" />
+                        </div>
+                    </div>
+
+                    <div class="field">
+                        <label for="contactSubject" data-i18n="form.subjectLabel">Asunto</label>
+                        <input type="text" id="contactSubject" name="subject" placeholder="Asunto" data-i18n-placeholder="form.subjectPlaceholder" />
+                    </div>
+
+                    <div class="field">
+                        <label for="contactMessage" data-i18n="form.messageLabel">Mensaje</label>
+                        <textarea id="contactMessage" name="message" placeholder="Cuéntame sobre tu proyecto..." data-i18n-placeholder="form.messagePlaceholder" required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary form-submit">
+                        <i class="fas fa-paper-plane" aria-hidden="true"></i> <span data-i18n="form.submit">Enviar mensaje</span>
+                    </button>
+                </form>
+            </div>
         </div>
     </section>
+    </main>
 
     <!-- ============================================ -->
     <!-- FOOTER -->
     <!-- ============================================ -->
     <footer role="contentinfo">
-        <p>
-            &copy; 2026 <span>Luis Naal</span>
-        </p>
+        <div class="footer-inner">
+            <p>
+                <span data-i18n="footer.built">Diseñado y desarrollado por</span> <strong>Luis Naal</strong>
+                <span class="footer-sep">·</span>
+                <span class="footer-tech">HTML / CSS / JS</span>
+            </p>
+            <a href="#home" class="to-top">
+                <span data-i18n="footer.top">Volver arriba</span> <i class="fas fa-arrow-up" aria-hidden="true"></i>
+            </a>
+        </div>
     </footer>
 
-        <script src="js/main.js"></script>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="js/main.js"></script>
 </body>
 </html>
