@@ -39,7 +39,9 @@
       'hero.linksAria': 'Enlaces profesionales',
       'hero.githubTitle': 'GitHub de Luis Naal',
       'hero.linkedinTitle': 'LinkedIn de Luis Naal',
-      'hero.cvTitle': 'Ver CV',
+      'hero.cvTitle': 'Descargar CV',
+      'hero.cvHref': 'docs/Luis_Naal_CV_Full_Stack_ES.pdf',
+      'hero.cvDownload': 'Luis_Naal_CV_Full_Stack_ES.pdf',
       'hero.photoAlt': 'Foto de perfil de Luis Naal Pacheco',
       'hero.badge': 'Desarrollador Full Stack',
       'hero.codeRole': 'Desarrollador Full Stack',
@@ -183,7 +185,9 @@
       'hero.linksAria': 'Professional links',
       'hero.githubTitle': 'Luis Naal on GitHub',
       'hero.linkedinTitle': 'Luis Naal on LinkedIn',
-      'hero.cvTitle': 'View CV',
+      'hero.cvTitle': 'Download CV',
+      'hero.cvHref': 'docs/Luis_Naal_CV_Full_Stack_EN.pdf',
+      'hero.cvDownload': 'Luis_Naal_CV_Full_Stack_EN.pdf',
       'hero.photoAlt': 'Profile photo of Luis Naal Pacheco',
       'hero.badge': 'Full Stack Developer',
       'hero.codeRole': 'Full Stack Developer',
@@ -324,7 +328,9 @@
     ['placeholder', collectBindings('[data-i18n-placeholder]', 'i18nPlaceholder')],
     ['aria-label', collectBindings('[data-i18n-aria-label]', 'i18nAriaLabel')],
     ['title', collectBindings('[data-i18n-title]', 'i18nTitle')],
-    ['alt', collectBindings('[data-i18n-alt]', 'i18nAlt')]
+    ['alt', collectBindings('[data-i18n-alt]', 'i18nAlt')],
+    ['href', collectBindings('[data-i18n-href]', 'i18nHref')],
+    ['download', collectBindings('[data-i18n-download]', 'i18nDownload')]
   ];
 
   /* ============================================================
